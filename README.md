@@ -8,7 +8,7 @@ Simulador para secundaria. Los estudiantes abastecen de electricidad a una ciuda
 
 Es un proyecto propio y nuevo, pensado para el aula, sin datos de nadie.
 
-**Demo:** https://energia-escuela.vercel.app · **Guía docente:** [docs/guia-docente.md](docs/guia-docente.md)
+**Demo:** https://energia-escuela-jp0rt4ls.vercel.app · **Guía docente:** [docs/guia-docente.md](docs/guia-docente.md)
 
 ![El simulador con un plan que deja luz todo el día](docs/simulador.jpg)
 
